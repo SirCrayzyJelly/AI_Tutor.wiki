@@ -5,7 +5,7 @@
 ### <u>PERT graf</u>
 <br></br>
 ![Ovdje se nalazi slika izrađenog PERT grafa s označenim kritičnim putem](https://github.com/SirCrayzyJelly/AI_Tutor/blob/main/Wiki%20slike/pert.png)
-_Za stvaranje grafa koristila se web aplikacija **Draw.io**_
+_Za stvaranje grafa koristila se web aplikacija [Draw.io](https://app.diagrams.net/)._
 <br></br>
 
 * Čvorovi: Predstavljaju ključne točke u projektu, poput početka ili završetka zadatka.
