@@ -45,4 +45,4 @@ python manage.py import_qa_csv <path/to/your/CSV/file>   # Ako je skripta uspjeÅ
 python manage.py runserver   # Ako Å¾elimo pristupiti django serveru da provjerimo bazu podataka
 ```
 
-
+>Visit: http://127.0.0.1:8000/admin/ to view and manage your data.
