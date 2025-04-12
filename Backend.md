@@ -1,0 +1,51 @@
+## Django baza podataka
+
+<br></br>
+
+Uporabom **django** knjižnice napravljen je _"Web framework"_ koji pomaže pri brzom razvoju web aplikacije, a za spremanje i manipulaciju podatcima koristi **SQLite** ili **MySQL**.
+
+```bash
+pip install django
+```
+
+<br></br>
+Osim osnovnih postavka kao što je kreacija i uključivanje aplikacije za razvoj bilo je potrebno kreirati <u>modul</u> formata CSV dokumenta (lekcija, pitanje, odgovor, link) te python skriptu (_** import_qa_csv.py**_) za čitanje CSV datoteke, raščlanbu i spremanje podataka u kreirani modul (klasu) _**QAEntry**_.
+> Paziti da skripta ima pravilno kodiranje (utf-8 u ovom slučaju) te da CSV datoteka bude u istom kodiranju. 
+<u>Predlaze se radi jednostavnosti da se CSV fromat sprema u Notepad (.txt) datoteku radi lakšeg određivanja kodiranja</u>
+
+<br></br>
+Kako bi se provela provjera i radi lakšeg upravnjanja pod **admin.py** dodaje se:
+```python
+from django.contrib import admin
+from .models import Message
+
+admin.site.register(Message)
+```
+
+_Kreiranje (učitavanje) našeg iskodiranog modula QAEntry_
+```bash
+python manage.py makemigrations
+python manage.py migrate
+```
+
+_Kreiranje servera:_
+```bash
+python manage.py createsuperuser
+```
+
+<br></br>
+<br></br>
+
+### Pokretanje i upravljanje programom
+Ako je sve isprogramirano kako treba, CSV je ispravnog fromata i ispravnog kodiranja može se započeti s uporabom skripte.
+```bash
+# Ako je skripta uspješno izvršena trebali bi dobiti poruku: "CSV file has been imported successfully!"
+
+python manage.py import_qa_csv <path/to/your/CSV/file>
+
+# Ako želimo pristupiti django serveru da provjerimo bazu podataka
+
+python manage.py runserver
+```
+
+
