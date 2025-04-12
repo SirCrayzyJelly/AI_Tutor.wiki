@@ -39,13 +39,10 @@ python manage.py createsuperuser
 ### Pokretanje i upravljanje programom
 Ako je sve isprogramirano kako treba, CSV je ispravnog fromata i ispravnog kodiranja može se započeti s uporabom skripte.
 ```bash
-# Ako je skripta uspješno izvršena trebali bi dobiti poruku: "CSV file has been imported successfully!"
+python manage.py migrate   # Obavezno - kreira db.sqlite3 koji je specifičan za svakog korisnika; db.sqlite3 obavezno dodati u .env datoteku
 
-python manage.py import_qa_csv <path/to/your/CSV/file>
-
-# Ako želimo pristupiti django serveru da provjerimo bazu podataka
-
-python manage.py runserver
+python manage.py import_qa_csv <path/to/your/CSV/file>   # Ako je skripta uspješno izvršena trebali bi dobiti poruku: "CSV file has been imported successfully!"
+python manage.py runserver   # Ako želimo pristupiti django serveru da provjerimo bazu podataka
 ```
 
 
