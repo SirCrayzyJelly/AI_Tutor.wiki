@@ -1,0 +1,1 @@
+Prvo treba instalirati Anacondu
