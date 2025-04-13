@@ -36,6 +36,28 @@ python manage.py createsuperuser
 <br></br>
 <br></br>
 
+### Učitavanje i spremanje baze u svoje razvojno okruženje
+Baza je spremljena u initial_data.json dokumentu kako bi se baza mogal normalno prenositi te koristiti.
+```bash
+# Backup (izvoz podataka iz baze)
+python dump_to_file.py
+
+# Restore (uvoz podataka u bazu)
+python load_from_file.py
+```
+
+<br></br>
+Kada se naprave promijene na **bazi podataka** ili u **model.py** potrebno je provesti sljedeće korake:
+```bash
+python manage.py makemigrations
+python manage.py migrate
+python dump_to_file.py
+```
+
+
+<br></br>
+<br></br>
+
 ### Pokretanje i upravljanje programom
 Ako je sve isprogramirano kako treba, CSV je ispravnog fromata i ispravnog kodiranja može se započeti s uporabom skripte.
 ```bash
