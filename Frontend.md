@@ -54,21 +54,33 @@ pip install google-genai
 ```
 Instaliraju se biblioteke za rad s Google Cloud uslugama i GenAI funkcionalnostima.
 
-Nakon instalacije se prozor može slobodno zatvoriti te prebaciti na VS code
+Nakon instalacije prozor možete zatvoriti i prebaciti se na VS code
 
 ## Postavljanje anaconda okruženja
 
 Da bi projekt radio treba ga postaviti na okruženje stvoreno u prijašnjem koraku. Pritiskom na ctrl+ shift + p izaberemo python:Select Interpreter , zatim odaberemo prijašnje stvoreno okruženje: _python3.11.11('AI_Tutor')_.
 
 ## Pokretanje programa
+Sljedeće dvije komande pokrenuti u dva različita terminala, najlakši način je koristiti split-ane terminale.
 
-Pokretanje komande u terminalu: 
+Da bi došli do split-anog terminala kliknemo na _Terminal_ -> _New Terminal_ zatim _Terminal _-> _Split Terminal_ ili kraticom na tipkovnici Ctrl+Shift+5 ili najjednostavniji način pritiskom na označenu tipku:
+
+![](https://github.com/SirCrayzyJelly/AI_Tutor/blob/main/Wiki%20slike/terminal.png)
+
+Zatim u oba terminala upisujemo naredbu za promjenu direktorija u Stremlit direktorij
+
+```bash
+cd Streamlit
+```
+
+U jednom od terminala prvo pokrenuti komandu(ako se ona ne pokrene prva, neće raditi): 
 ```bash
 python -m uvicorn main:app --reload
 ```
-služi za pokretanje web aplikacije koja je napisana koristeći _FastAPI _framework, pri čemu se koristi Uvicorn kao ASGI server.
-Na drugom terminalu se pokrene komanda: 
+Služi za pokretanje web aplikacije koja je napisana koristeći _FastAPI  framework_, pri čemu se koristi _Uvicorn_ kao ASGI server.
+
+Na drugom terminalu pokrenuti komandu(nakon što se prva komanda uspješno izvršila): 
 ```bash
 streamlit run streamlit_app.py
 ```
-pokreće aplikaciju koja je razvijena pomoću _Streamlit_ biblioteke i zajedno s time i google preglednik web karticom. 
+Pokreće aplikaciju koja je razvijena pomoću _Streamlit_ biblioteke i zajedno s time pokreće _Google_ preglednik s web karticom. 
