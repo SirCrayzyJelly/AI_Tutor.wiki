@@ -80,3 +80,17 @@ python manage.py import_qa_csv <path/to/your/CSV/file> --subject "Programsko in�
 # Ako je skripta uspješno izvršena trebali bi dobiti poruku: "CSV file has been imported successfully!"
 # Umjesto "Programsko inženjerstvo" piše se kolegij na koji se odnose navedena pitanja
 ```
+
+
+## Pisanje CSV dokumenta
+
+<br></br>
+
+Kako bi mogli pravilno i lijepo popuniti bazu podataka trebamo se držati nekog pravila pisanja CSV dokumenata pa ćemo zato svaki novi red označavati znakom **\n**, natuknice ćemo označavati crticom ili točkicom, a kod ćemo pisati kao i inače samo što će sve biti pod navodnim znacima.
+
+<br></br>
+Primjeri:
+
+>Zašto učiti asemblerski jezik?;"- Pomaže razumijevanju rada procesora\n- Brži od jezika višeg nivoa\n- Koristan u kritičnim dijelovima koda za performanse\n- Omogućuje pristup operacijama koje kompajleri ne koriste (npr. ROR, RRX)\n- Koristi se za boot kod, drivere, kompajlere\n- Potreban u aplikacijama osjetljivim na kašnjenje\n- Bolje razumijevanje jezika višeg nivoa"; 
+
+>1;"Koji je C kod?";"int main(void) {\n  int i; for(i=0;i<10;i++) total+=i;\n}";"http://example.com"
