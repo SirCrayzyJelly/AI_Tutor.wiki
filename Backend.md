@@ -76,5 +76,7 @@ Ako je sve isprogramirano kako treba, CSV je ispravnog fromata i ispravnog kodir
 ```bash
 python manage.py migrate   # Obavezno - kreira db.sqlite3 koji je specifičan za svakog korisnika; db.sqlite3 obavezno dodati u .env datoteku
 
-python manage.py import_qa_csv <path/to/your/CSV/file>   # Ako je skripta uspješno izvršena trebali bi dobiti poruku: "CSV file has been imported successfully!"
+python manage.py import_qa_csv <path/to/your/CSV/file> --subject "Programsko inženjerstvo"  
+# Ako je skripta uspješno izvršena trebali bi dobiti poruku: "CSV file has been imported successfully!"
+# Umjesto "Programsko inženjerstvo" piše se kolegij na koji se odnose navedena pitanja
 ```
