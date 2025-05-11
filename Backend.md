@@ -87,10 +87,12 @@ python manage.py import_qa_csv <path/to/your/CSV/file> --subject "Programsko in�
 <br></br>
 
 Kako bi mogli pravilno i lijepo popuniti bazu podataka trebamo se držati nekog pravila pisanja CSV dokumenata pa ćemo zato svaki novi red označavati znakom **\n**, natuknice ćemo označavati crticom ili točkicom, a kod ćemo pisati kao i inače samo što će sve biti pod navodnim znacima.
-
+U slučaju da nema linka, to polje ostaje prazno, a dodaje se samo delimiter (';').
 <br></br>
 Primjeri:
 
 >Zašto učiti asemblerski jezik?;"- Pomaže razumijevanju rada procesora\n- Brži od jezika višeg nivoa\n- Koristan u kritičnim dijelovima koda za performanse\n- Omogućuje pristup operacijama koje kompajleri ne koriste (npr. ROR, RRX)\n- Koristi se za boot kod, drivere, kompajlere\n- Potreban u aplikacijama osjetljivim na kašnjenje\n- Bolje razumijevanje jezika višeg nivoa"; 
 
 >1;"Koji je C kod?";"int main(void) {\n  int i; for(i=0;i<10;i++) total+=i;\n}";"http://example.com"
+
+>1;"Koji je C kod?";"int main(void) {\n  int i; for(i=0;i<10;i++) total+=i;\n}"**;;**
