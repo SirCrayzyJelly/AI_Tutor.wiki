@@ -36,7 +36,7 @@ FAISS (Facebook AI Similarity Search) omogućuje brzo pretraživanje sličnosti 
 3. Tijekom upita, korisnički unos se također vektorizira i pretražuju se **top K** najsličnijih chunkova u indeksu.
 4. Ako je sličnost iznad praga (u našem slučaju `0.75`), vraća se povezani odgovor.
 
-## Chatbot API (`main.py`)
+## Chatbot API (main.py)
 
 1. Prvo se pokušava pronaći odgovor u FAISS bazi znanja.
 2. Ako nema dovoljno sličnosti (nema odgovora iz baze), koristi se **Gemini API** (Google Generative AI) kao rezervna opcija.
