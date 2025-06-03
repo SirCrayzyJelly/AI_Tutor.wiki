@@ -2,12 +2,12 @@
 
 **Primjena u projektu:**
 - **Frontend (klijent)** šalje korisnička pitanja putem korisničkog sučelja (UI).
-- **Backend (server)**, izrađen pomoću **FastAPI**, prima upit, obrađuje ga (pretražuje bazu znanja ili koristi AI), i vraća odgovor korisniku.
+- **Backend (server)**, izrađen pomoću **FastAPI**, prima upit, obrađuje ga (pretražuje bazu podataka ili koristi AI), i vraća odgovor korisniku.
 
 ## Slojevita arhitektura (Layered Architecture)
 
 **Primjena u projektu – slojevi:**
-- **Prezentacijski sloj**: korisničko sučelje izrađeno pomoću **Streamlit** (ili drugog frontenda)
+- **Prezentacijski sloj**: korisničko sučelje izrađeno pomoću **Streamlit** 
 - **Aplikacijski sloj**: API servis baziran na **FastAPI** (`main.py`)
 - **Logički sloj**: poslovna logika — vektorizacija i pretraga (`vektorizacija.py`)
 - **Sloj podataka**: datoteke **`initial_data.json`**, **`initial_chunks.json`**, **FAISS indeks**
